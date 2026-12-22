@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+backend/.env
+backend/data/
+backend/models/*.pt
+backend/runs/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# OS / editors
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+*.log
+
+# Raw video is never committed
+*.mp4
+*.avi
+*.mov
+*.mkv
